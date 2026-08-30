@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Focused State -->
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/button_focused_bg" />
+            <stroke android:width="2dp" android:color="@color/button_focused_border" />
+            <corners android:radius="8dp" />
+        </shape>
+    </item>
+    
+    <!-- Pressed State -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/tv_primary_variant" />
+            <corners android:radius="8dp" />
+        </shape>
+    </item>
+    
+    <!-- Default Unfocused State -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/button_unfocused_bg" />
+            <corners android:radius="8dp" />
+        </shape>
+    </item>
+</selector>

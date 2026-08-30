@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme for Android TV / Fire TV -->
+    <style name="Theme.MyApplication" parent="android:Theme.DeviceDefault.NoActionBar">
+        <!-- Main colors -->
+        <item name="android:colorPrimary">@color/tv_primary</item>
+        <item name="android:colorPrimaryDark">@color/tv_primary_variant</item>
+        <item name="android:colorAccent">@color/tv_primary</item>
+        
+        <!-- Background and Window -->
+        <item name="android:windowBackground">@color/tv_background</item>
+        <item name="android:colorBackground">@color/tv_background</item>
+        <item name="android:textColorPrimary">@color/tv_text_primary</item>
+        <item name="android:textColorSecondary">@color/tv_text_secondary</item>
+        
+        <!-- TV UI Enhancements -->
+        <item name="android:buttonStyle">@style/Widget.TV.Button</item>
+    </style>
+
+    <!-- Custom Button Style with Focus States for TV remote -->
+    <style name="Widget.TV.Button" parent="android:Widget.DeviceDefault.Button">
+        <item name="android:background">@drawable/tv_button_selector</item>
+        <item name="android:textColor">@color/tv_text_primary</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingLeft">24dp</item>
+        <item name="android:paddingRight">24dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:focusable">true</item>
+        <item name="android:focusableInTouchMode">false</item>
+        <item name="android:minWidth">120dp</item>
+    </style>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="tv_background">#FF000000</color>
+    <color name="tv_surface">#FF111111</color>
+    <color name="tv_primary">#FFE50914</color>
+    <color name="tv_primary_variant">#FFB81D24</color>
+    <color name="tv_text_primary">#FFFFFFFF</color>
+    <color name="tv_text_secondary">#FFBDBDBD</color>
+    
+    <!-- Button States -->
+    <color name="button_focused_border">#FFE50914</color>
+    <color name="button_focused_bg">#FF333333</color>
+    <color name="button_unfocused_bg">#FF222222</color>
+</resources>

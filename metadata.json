@@ -1,0 +1,6 @@
+{
+  "name": "RS Anime TV",
+  "description": "Android TV / Google TV application for RS Anime.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
